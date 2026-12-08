@@ -1,0 +1,4 @@
+Date,Ticker,Company,Quantity,Buy Price,Current Price,Invested,Current Value,Gain/Loss,Gain/Loss %
+2026-12-08,AAPL,Apple Inc.,10.0,150.0,180.0,1500.0,1800.0,300.0,20.0
+2026-12-08,MSFT,Microsoft,5.0,300.0,280.0,1500.0,1400.0,-100.0,-6.67
+2026-12-08,TOTAL,,,,,3000.0,3200.0,200.0,6.67
