@@ -1,0 +1,11 @@
+2026-12-11 14:53:42,920 | INFO | Started organizing: C:\Users\shaik\OneDrive\Desktop\TestFolder
+2026-12-11 14:53:42,931 | INFO | Moved: notes.txt  ->  Documents/
+2026-12-11 14:53:42,944 | INFO | Moved: photo.jpg  ->  Images/
+2026-12-11 14:53:42,959 | INFO | Moved: photo2.png  ->  Images/
+2026-12-11 14:53:42,965 | INFO | Moved: report.pdf  ->  Documents/
+2026-12-11 14:53:42,991 | INFO | Moved: script.py  ->  Code/
+2026-12-11 14:53:43,003 | INFO | Moved: video.mp4  ->  Videos/
+2026-12-11 14:53:43,014 | INFO | Organizing finished.
+2026-12-11 14:59:07,227 | INFO | Started organizing: C:\Users\shaik\OneDrive\Desktop\TestFolder
+2026-12-11 14:59:07,240 | INFO | Moved: notes.txt  ->  Documents/
+2026-12-11 14:59:07,242 | INFO | Organizing finished.
