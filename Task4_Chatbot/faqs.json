@@ -1,0 +1,56 @@
+{
+  "business_name": "TechMart",
+  "intents": [
+    {
+      "name": "greeting",
+      "keywords": ["hello", "hi", "hey", "good morning", "good evening"],
+      "response": "Hello! Welcome to TechMart support. How can I help you today?"
+    },
+    {
+      "name": "business_hours",
+      "keywords": ["hours", "timing", "timings", "open", "close", "opening", "closing"],
+      "response": "We are open Monday to Saturday, 9:00 AM to 8:00 PM. We are closed on Sundays."
+    },
+    {
+      "name": "products",
+      "keywords": ["product", "products", "laptop", "laptops", "mobile", "phone", "headphones", "sell"],
+      "response": "We sell laptops, mobile phones, headphones and accessories."
+    },
+    {
+      "name": "price",
+      "keywords": ["price", "prices", "cost", "costs", "cheap", "rate"],
+      "response": "Laptops start from Rs. 30,000, phones from Rs. 8,000 and headphones from Rs. 500."
+    },
+    {
+      "name": "delivery",
+      "keywords": ["delivery", "deliver", "shipping", "ship", "courier"],
+      "response": "We deliver across India in 3 to 5 working days. Delivery is free above Rs. 999."
+    },
+    {
+      "name": "return_policy",
+      "keywords": ["return", "returns", "refund", "replace", "replacement", "exchange"],
+      "response": "You can return a product within 7 days of delivery if it is unused and in its original box."
+    },
+    {
+      "name": "warranty",
+      "keywords": ["warranty", "guarantee", "repair"],
+      "response": "All products come with a 1 year manufacturer warranty."
+    },
+    {
+      "name": "payment",
+      "keywords": ["payment", "pay", "upi", "card", "cash", "cod"],
+      "response": "We accept UPI, debit and credit cards, net banking and cash on delivery."
+    },
+    {
+      "name": "contact",
+      "keywords": ["contact", "phone number", "email", "call", "support", "address"],
+      "response": "You can reach us at support@techmart.com or call 1800-123-4567."
+    },
+    {
+      "name": "thanks",
+      "keywords": ["thanks", "thank", "thankyou"],
+      "response": "You're welcome! Is there anything else I can help you with?"
+    }
+  ],
+  "fallback": "Sorry, I did not understand that. You can ask me about business hours, products, prices, delivery, returns, warranty, payment or contact details."
+}
